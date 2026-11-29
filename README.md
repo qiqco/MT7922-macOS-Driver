@@ -1,3 +1,27 @@
+本库停止更新，转移至作者仓库
+
+Wifi库：https://github.com/angus666888/MT7922AirLink
+
+蓝牙库：https://github.com/angus666888/MT7922Bluetooth
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # MT7922 macOS Driver (Hackintosh)
 
 > **仓库管理员：** qiqco ｜ **作者：** Angus666888 ｜ **驱动测试 QQ 群：** `708393964`  
